@@ -1,0 +1,8 @@
+.vscode/
+AppData/
+*.log
+*.tmp
+*.cache
+Thumbs.db
+.DS_Store
+node_modules/
