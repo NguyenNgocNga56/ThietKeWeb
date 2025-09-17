@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vietnam">
+<head>
+    <title>Định dạng văn bản trong bảng</title>
+    <style>
+        table { 
+            font-family: Arial;
+            width: 600px;
+            border-collapse: collapse;
+            margin: auto;
+        }
+        th {
+            color: green;
+            font-weight: bold;
+            font-size: 35px;
+            text-align: center;
+        }
+        td {
+            padding: 5px 10px;
+        }
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+        .code-block {
+            background-color: #c0c0c0;
+            font-family: Arial;
+            white-space: pre-wrap;
+            color: blue;
+            font-size: 17px;
+        }   
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th colspan="2">Định dạng văn bản</th>
+            </tr>
+        </thead>
+        <tbody>
+                <td><b><u>Hóa học:</u></b></td>
+                <td>Nước: <span class="highlight">H<sub>2</sub>O</span> ; Axit Sunfuric: <span class="highlight">H<sub>2</sub>SO<sub>4</sub></span></td>
+            </tr>
+            <tr>
+                <td><b><u>Toán học:</u></b></td>
+                <td>Phương trình bậc 2: <span class="highlight"><i>ax<sup>2</sup> + bx + c = 0</i></span></td>
+            </tr>
+            <tr>
+                <td><b><u>Tin học:</u></b></td>
+                <td><i>Vòng lặp For:</i></td>
+            </tr>
+            <tr>
+                <td colspan="2" class="code-block">
+                                For i = 0 To 10
+                                
+                                        Tong = Tong + 1
+
+                                Next
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
